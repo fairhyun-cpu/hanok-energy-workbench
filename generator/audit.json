@@ -1,0 +1,340 @@
+{
+  "parameters": {
+    "wallLength": 42,
+    "wallWidth": 24,
+    "centerX": 0,
+    "centerY": 0,
+    "floorZ": 0,
+    "wallHeight": 8.776710476957106,
+    "ceilingZ": 4.7,
+    "roofX": 0,
+    "roofY": 0,
+    "roofZ": 0,
+    "roofYaw": 0,
+    "northAxis": 0
+  },
+  "settings": {
+    "roofThickness": 0.2,
+    "roofConductivity": 1.4,
+    "roofDensity": 1800,
+    "roofSpecificHeat": 840,
+    "roofSolarAbsorptance": 0.6,
+    "roofInsulationR": 2.5,
+    "wallInsulationR": 2.5,
+    "ceilingInsulationR": 2.5,
+    "floorInsulationR": 2.5,
+    "roomSystem": "IdealLoads",
+    "atticSystem": "None",
+    "roomHeating": 20,
+    "roomCooling": 26,
+    "atticHeating": 20,
+    "atticCooling": 26,
+    "runMode": "annual"
+  },
+  "cases": {
+    "source": {
+      "roofFaces": 1114,
+      "heatTransferSurfaces": 1389,
+      "shadingFaces": 1082,
+      "roofAreaM2": 1190.5322790482155,
+      "floorAreaM2": 1008,
+      "atticVolumeM3": 9755.942209279752,
+      "roomVolumeM3": 4737.6,
+      "elapsed_seconds": {
+        "median": 60.898574399994686,
+        "min": 60.807113899849355,
+        "max": 62.6489613999147,
+        "repeats": 3
+      },
+      "annual_results": {
+        "ROOM_temperature_C": {
+          "min": 19.999999999999996,
+          "max": 24.734972114810738,
+          "mean": 20.994031088989598,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": 4.085269272754519,
+          "max": 29.295344131779316,
+          "mean": 16.85197721642525,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 25715.29594396076,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0
+      }
+    },
+    "planar": {
+      "roofFaces": 28,
+      "heatTransferSurfaces": 53,
+      "shadingFaces": 12,
+      "roofAreaM2": 1184.4641290928562,
+      "floorAreaM2": 1008,
+      "atticVolumeM3": 9953.80520520153,
+      "roomVolumeM3": 4737.6,
+      "approximation": {
+        "version": 1,
+        "sourceTriangles": 1848,
+        "panelCount": 28,
+        "triangleCount": 52,
+        "maxSampledHeightDifference": 1.0017489354783233,
+        "checkedSourceVertices": 1267
+      },
+      "elapsed_seconds": {
+        "median": 2.3811939998995513,
+        "min": 2.3769888998940587,
+        "max": 2.3946704999543726,
+        "repeats": 3
+      },
+      "annual_results": {
+        "ROOM_temperature_C": {
+          "min": 19.999999999999993,
+          "max": 24.737721585494953,
+          "mean": 20.994350886944694,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": 4.048446199115744,
+          "max": 29.300874005635354,
+          "mean": 16.839418938609942,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 25756.05048189966,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0
+      }
+    }
+  },
+  "weather": "C:\\EnergyPlusV24-2-0\\WeatherData\\KOR_SO_Seoul.WS.471080_TMYx.2011-2025\\KOR_SO_Seoul.WS.471080_TMYx.2011-2025.epw",
+  "runs": [
+    {
+      "case": "source",
+      "repeat": 1,
+      "elapsed_seconds": 60.807113899849355,
+      "summary": "EnergyPlus Completed Successfully-- 6 Warning; 0 Severe Errors; Elapsed Time=00hr 01min  0.52sec",
+      "results": {
+        "ROOM_temperature_C": {
+          "min": 19.999999999999996,
+          "max": 24.734972114810738,
+          "mean": 20.994031088989598,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": 4.085269272754519,
+          "max": 29.295344131779316,
+          "mean": 16.85197721642525,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 25715.29594396076,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0
+      }
+    },
+    {
+      "case": "planar",
+      "repeat": 1,
+      "elapsed_seconds": 2.3811939998995513,
+      "summary": "EnergyPlus Completed Successfully-- 1 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  2.11sec",
+      "results": {
+        "ROOM_temperature_C": {
+          "min": 19.999999999999993,
+          "max": 24.737721585494953,
+          "mean": 20.994350886944694,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": 4.048446199115744,
+          "max": 29.300874005635354,
+          "mean": 16.839418938609942,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 25756.05048189966,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0
+      }
+    },
+    {
+      "case": "planar",
+      "repeat": 2,
+      "elapsed_seconds": 2.3769888998940587,
+      "summary": "EnergyPlus Completed Successfully-- 1 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  2.10sec",
+      "results": {
+        "ROOM_temperature_C": {
+          "min": 19.999999999999993,
+          "max": 24.737721585494953,
+          "mean": 20.994350886944694,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": 4.048446199115744,
+          "max": 29.300874005635354,
+          "mean": 16.839418938609942,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 25756.05048189966,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0
+      }
+    },
+    {
+      "case": "source",
+      "repeat": 2,
+      "elapsed_seconds": 60.898574399994686,
+      "summary": "EnergyPlus Completed Successfully-- 6 Warning; 0 Severe Errors; Elapsed Time=00hr 01min  0.58sec",
+      "results": {
+        "ROOM_temperature_C": {
+          "min": 19.999999999999996,
+          "max": 24.734972114810738,
+          "mean": 20.994031088989598,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": 4.085269272754519,
+          "max": 29.295344131779316,
+          "mean": 16.85197721642525,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 25715.29594396076,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0
+      }
+    },
+    {
+      "case": "source",
+      "repeat": 3,
+      "elapsed_seconds": 62.6489613999147,
+      "summary": "EnergyPlus Completed Successfully-- 6 Warning; 0 Severe Errors; Elapsed Time=00hr 01min  2.34sec",
+      "results": {
+        "ROOM_temperature_C": {
+          "min": 19.999999999999996,
+          "max": 24.734972114810738,
+          "mean": 20.994031088989598,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": 4.085269272754519,
+          "max": 29.295344131779316,
+          "mean": 16.85197721642525,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 25715.29594396076,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0
+      }
+    },
+    {
+      "case": "planar",
+      "repeat": 3,
+      "elapsed_seconds": 2.3946704999543726,
+      "summary": "EnergyPlus Completed Successfully-- 1 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  2.09sec",
+      "results": {
+        "ROOM_temperature_C": {
+          "min": 19.999999999999993,
+          "max": 24.737721585494953,
+          "mean": 20.994350886944694,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": 4.048446199115744,
+          "max": 29.300874005635354,
+          "mean": 16.839418938609942,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 25756.05048189966,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0
+      }
+    }
+  ],
+  "assignment_checks": [
+    {
+      "case": "roof-R-0.5",
+      "repeat": 1,
+      "elapsed_seconds": 2.383109299931675,
+      "summary": "EnergyPlus Completed Successfully-- 1 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  2.10sec",
+      "results": {
+        "ROOM_temperature_C": {
+          "min": 19.999999999999996,
+          "max": 25.46353981671964,
+          "mean": 21.12877735137432,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": -0.8543254305566861,
+          "max": 31.68490212508973,
+          "mean": 15.942770366401474,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 28940.734913499848,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0
+      }
+    },
+    {
+      "case": "both-conditioned",
+      "repeat": 1,
+      "elapsed_seconds": 0.4776518999133259,
+      "summary": "EnergyPlus Completed Successfully-- 1 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  0.21sec",
+      "results": {
+        "ROOM_temperature_C": {
+          "min": 20.0,
+          "max": 20.0,
+          "mean": 20.0,
+          "hours": 24
+        },
+        "ATTIC_temperature_C": {
+          "min": 20.0,
+          "max": 20.000000000000004,
+          "mean": 20.0,
+          "hours": 24
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 105.37812162260379,
+        "ROOM_IDEALLOADS_cooling_kWh": 0.0,
+        "ATTIC_IDEALLOADS_heating_kWh": 322.89741372338113,
+        "ATTIC_IDEALLOADS_cooling_kWh": 0.0
+      }
+    },
+    {
+      "case": "cooling-check",
+      "repeat": 1,
+      "elapsed_seconds": 2.3731775998603553,
+      "summary": "EnergyPlus Completed Successfully-- 1 Warning; 0 Severe Errors; Elapsed Time=00hr 00min  2.10sec",
+      "results": {
+        "ROOM_temperature_C": {
+          "min": 17.999999999999996,
+          "max": 20.000000000000007,
+          "mean": 18.830274325484815,
+          "hours": 8760
+        },
+        "ATTIC_temperature_C": {
+          "min": 3.4786206095983365,
+          "max": 28.3852155306083,
+          "mean": 16.278088392014357,
+          "hours": 8760
+        },
+        "ROOM_IDEALLOADS_heating_kWh": 18862.43242756252,
+        "ROOM_IDEALLOADS_cooling_kWh": 5404.48027029117
+      }
+    }
+  ],
+  "zone_assignment": [
+    {
+      "name": "ROOM",
+      "floorArea_m2": 1008.0,
+      "volume_m3": 4737.6,
+      "countsInTotalArea": 1
+    },
+    {
+      "name": "ATTIC",
+      "floorArea_m2": 1008.0,
+      "volume_m3": 9953.8052052,
+      "countsInTotalArea": 0
+    }
+  ],
+  "browser_export_check": {
+    "roof_conductivity_W_mK": 0.7,
+    "roof_insulation_R_m2K_W": 4,
+    "Room_IdealLoads": true,
+    "Attic_equipment": false,
+    "Room_temperature_C": [
+      20,
+      20
+    ],
+    "Attic_temperature_C": [
+      10.05613679060804,
+      10.373052952644137
+    ],
+    "severe_errors": 0
+  }
+}

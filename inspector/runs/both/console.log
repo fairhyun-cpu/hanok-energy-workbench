@@ -1,0 +1,25 @@
+EnergyPlus Starting
+EnergyPlus, Version 24.2.0-94a887817b, YMD=2026.12.11 17:23
+Adjusting Air System Sizing
+Adjusting Standard 62.1 Ventilation Sizing
+Initializing Simulation
+Reporting Surfaces
+Beginning Primary Simulation
+Initializing New Environment Parameters
+Warming up {1}
+Warming up {2}
+Warming up {3}
+Warming up {4}
+Warming up {5}
+Warming up {6}
+Warming up {7}
+Warming up {8}
+Warming up {9}
+Warming up {10}
+Warming up {11}
+Warming up {12}
+Starting Simulation at 01/21 for GEOMETRY_CHECK_DAY
+Writing tabular output file results using comma format.
+Writing final SQL reports
+EnergyPlus Run Time=00hr 00min  0.24sec
+EnergyPlus Completed Successfully.

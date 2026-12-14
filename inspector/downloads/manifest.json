@@ -1,0 +1,58 @@
+[
+  {
+    "case": "export-default",
+    "label": "생성기 기본값 · 실내와 Attic 설비 없음",
+    "hours": 24,
+    "path": "export-default-native-output.zip",
+    "bytes": 86521
+  },
+  {
+    "case": "baseline",
+    "label": "검증용 · 실내 냉난방 / Attic 비공조",
+    "hours": 8760,
+    "path": "baseline-native-output.zip",
+    "bytes": 14254372
+  },
+  {
+    "case": "both",
+    "label": "분리 운전 · 실내 20°C / Attic 15°C",
+    "hours": 24,
+    "path": "both-native-output.zip",
+    "bytes": 93313
+  },
+  {
+    "case": "cooling",
+    "label": "냉방 확인 · 실내 18/20°C",
+    "hours": 8760,
+    "path": "cooling-native-output.zip",
+    "bytes": 14296748
+  },
+  {
+    "case": "roof-r",
+    "label": "재료 반응 · 지붕 단열 R=0.5",
+    "hours": 8760,
+    "path": "roof-r-native-output.zip",
+    "bytes": 14311127
+  },
+  {
+    "case": "wwr-20",
+    "label": "WWR 20% · 실내 외벽 중앙점 축소",
+    "hours": 8760,
+    "path": "wwr-20-native-output.zip",
+    "bytes": 14813058
+  },
+  {
+    "case": "wwr-40",
+    "label": "WWR 40% · 실내 외벽 중앙점 축소",
+    "hours": 8760,
+    "path": "wwr-40-native-output.zip",
+    "bytes": 14875806
+  },
+  {
+    "case": "wwr-60",
+    "label": "WWR 60% · 실내 외벽 중앙점 축소",
+    "hours": 8760,
+    "path": "wwr-60-native-output.zip",
+    "bytes": 14905054
+  }
+]

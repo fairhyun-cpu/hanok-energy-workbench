@@ -1,0 +1,166 @@
+Program Version,EnergyPlus, Version 24.2.0-94a887817b, YMD=2026.12.11 17:24
+! <Version>, Version ID
+ Version, 24.2
+! <Timesteps per Hour>, #TimeSteps, Minutes per TimeStep {minutes}
+ Timesteps per Hour,  4, 15
+! <System Convergence Limits>, Minimum System TimeStep {minutes}, Max HVAC Iterations, Minimum Plant Iterations, Maximum Plant Iterations
+ System Convergence Limits, 1, 20, 2, 8
+! <Simulation Control>, Do Zone Sizing, Do System Sizing, Do Plant Sizing, Do Design Days, Do Weather Simulation, Do HVAC Sizing Simulation
+ Simulation Control, No, No, No, Yes, No, No
+! <Performance Precision Tradeoffs>, Use Coil Direct Simulation, Zone Radiant Exchange Algorithm, Override Mode, Number of Timestep In Hour, Force Euler Method, Minimum Number of Warmup Days, Force Suppress All Begin Environment Resets, Minimum System Timestep, MaxZoneTempDiff, MaxAllowedDelTemp
+ Performance Precision Tradeoffs, No, CarrollMRT, NORMAL, 4, No, 1, No, 1.0, 0.300, 2.0000E-003
+! <Output Reporting Tolerances>, Tolerance for Time Heating Setpoint Not Met, Tolerance for Zone Cooling Setpoint Not Met Time
+ Output Reporting Tolerances, 0.200, 0.200, 
+! <Site:GroundTemperature:BuildingSurface>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:BuildingSurface,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00,  18.00
+! <Site:GroundTemperature:Shallow>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:Shallow,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00,  13.00
+! <Site:GroundTemperature:Deep>,Jan{C},Feb{C},Mar{C},Apr{C},May{C},Jun{C},Jul{C},Aug{C},Sep{C},Oct{C},Nov{C},Dec{C}
+ Site:GroundTemperature:Deep,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00,  16.00
+! <Site:GroundReflectance>,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+ Site:GroundReflectance,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20
+! <Site:GroundReflectance:SnowModifier>, Normal, Daylighting {dimensionless}
+ Site:GroundReflectance:SnowModifier,   1.000,   1.000
+! <Site:GroundReflectance:Snow>,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+ Site:GroundReflectance:Snow,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20
+! <Site:GroundReflectance:Snow:Daylighting>,Jan{dimensionless},Feb{dimensionless},Mar{dimensionless},Apr{dimensionless},May{dimensionless},Jun{dimensionless},Jul{dimensionless},Aug{dimensionless},Sep{dimensionless},Oct{dimensionless},Nov{dimensionless},Dec{dimensionless}
+ Site:GroundReflectance:Snow:Daylighting,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20,  0.20
+! <Environment:Weather Station>,Wind Sensor Height Above Ground {m},Wind Speed Profile Exponent {},Wind Speed Profile Boundary Layer Thickness {m},Air Temperature Sensor Height Above Ground {m},Wind Speed Modifier Coefficient-Internal,Temperature Modifier Coefficient-Internal
+Environment:Weather Station,10.000,0.140,270.000,1.500,1.586,9.750E-003
+! <Site:Location>, Location Name, Latitude {N+/S- Deg}, Longitude {E+/W- Deg},  Time Zone Number {GMT+/-}, Elevation {m},  Standard Pressure at Elevation {Pa}, Standard RhoAir at Elevation
+Site:Location,GEOMETRY_TEST_LOCATION,37.57,126.98,9.00,86.00,100296,1.1921
+! <Site Water Mains Temperature Information>,Calculation Method{},Water Mains Temperature Schedule Name{},Annual Average Outdoor Air Temperature{C},Maximum Difference In Monthly Average Outdoor Air Temperatures{deltaC},Fixed Default Water Mains Temperature{C}
+Site Water Mains Temperature Information,FixedDefault,NA,NA,NA,10.0
+! <Building Information>, Building Name,North Axis {deg},Terrain,  Loads Convergence Tolerance Value,Temperature Convergence Tolerance Value,  Solar Distribution,Maximum Number of Warmup Days,Minimum Number of Warmup Days
+ Building Information,Hanok_Geometry,0.000,Suburbs,4.00000E-002,0.40000,FullExterior,25,6
+! <Inside Convection Algorithm>, Algorithm {Simple | TARP | CeilingDiffuser | AdaptiveConvectionAlgorithm}
+Inside Convection Algorithm,TARP
+! <Outside Convection Algorithm>, Algorithm {SimpleCombined | TARP | MoWitt | DOE-2 | AdaptiveConvectionAlgorithm}
+Outside Convection Algorithm,DOE-2
+! <Sky Radiance Distribution>, Value {Anisotropic}
+Sky Radiance Distribution,Anisotropic
+! <Zone Air Solution Algorithm>, Algorithm {ThirdOrderBackwardDifference | AnalyticalSolution | EulerMethod}, Space Heat Balance Sizing, Space Heat Balance Simulation
+ Zone Air Solution Algorithm, ThirdOrderBackwardDifference, No, No
+! <Zone Air Carbon Dioxide Balance Simulation>, Simulation {Yes/No}, Carbon Dioxide Concentration
+ Zone Air Carbon Dioxide Balance Simulation, No,N/A
+! <Zone Air Generic Contaminant Balance Simulation>, Simulation {Yes/No}, Generic Contaminant Concentration
+ Zone Air Generic Contaminant Balance Simulation, No,N/A
+! <Zone Air Mass Flow Balance Simulation>, Enforce Mass Balance, Adjust Zone Mixing and Return {AdjustMixingOnly | AdjustReturnOnly | AdjustMixingThenReturn | AdjustReturnThenMixing | None}, Adjust Zone Infiltration {AddInfiltration | AdjustInfiltration | None}, Infiltration Zones {MixingSourceZonesOnly | AllZones}
+ Zone Air Mass Flow Balance Simulation, No,N/A,N/A,N/A
+! <HVACSystemRootFindingAlgorithm>, Value {RegulaFalsi | Bisection | BisectionThenRegulaFalsi | RegulaFalsiThenBisection}
+ HVACSystemRootFindingAlgorithm, RegulaFalsi
+! <Environment:Site Atmospheric Variation>,Wind Speed Profile Exponent {},Wind Speed Profile Boundary Layer Thickness {m},Air Temperature Gradient Coefficient {K/m}
+Environment:Site Atmospheric Variation,0.220,370.000,6.500000E-003
+! <Shadowing/Sun Position Calculations Annual Simulations>, Shading Calculation Method, Shading Calculation Update Frequency Method, Shading Calculation Update Frequency {days}, Maximum Figures in Shadow Overlap Calculations {}, Polygon Clipping Algorithm, Pixel Counting Resolution, Sky Diffuse Modeling Algorithm, Output External Shading Calculation Results, Disable Self-Shading Within Shading Zone Groups, Disable Self-Shading From Shading Zone Groups to Other Zones
+Shadowing/Sun Position Calculations Annual Simulations,PolygonClipping,Periodic,20,50000,ConvexWeilerAtherton,512,SimpleSkyDiffuseModeling,No,No,No
+! <Surface Geometry>,Starting Corner,Vertex Input Direction,Coordinate System,Daylight Reference Point Coordinate System,Rectangular (Simple) Surface Coordinate System
+ Surface Geometry,UpperLeftCorner,Counterclockwise,WorldCoordinateSystem,WorldCoordinateSystem,WorldCoordinateSystem
+! <Surface Heat Transfer Algorithm>, Value {CTF - ConductionTransferFunction | EMPD - MoisturePenetrationDepthConductionTransferFunction | CondFD - ConductionFiniteDifference | HAMT - CombinedHeatAndMoistureFiniteElement} - Description,Inside Surface Max Temperature Limit{C}, Surface Convection Coefficient Lower Limit {W/m2-K}, Surface Convection Coefficient Upper Limit {W/m2-K}
+Surface Heat Transfer Algorithm, CTF - ConductionTransferFunction,200,0.10,1000.0
+! <Shading Summary>, Number of Fixed Detached Shades, Number of Building Detached Shades, Number of Attached Shades
+ Shading Summary,0,12,0
+! <Zone Summary>, Number of Zones, Number of Zone Surfaces, Number of SubSurfaces
+ Zone Summary,2,53,0
+! <Zone Information>,Zone Name,North Axis {deg},Origin X-Coordinate {m},Origin Y-Coordinate {m},Origin Z-Coordinate {m},Centroid X-Coordinate {m},Centroid Y-Coordinate {m},Centroid Z-Coordinate {m},Type,Zone Multiplier,Zone List Multiplier,Minimum X {m},Maximum X {m},Minimum Y {m},Maximum Y {m},Minimum Z {m},Maximum Z {m},Ceiling Height {m},Volume {m3},Zone Inside Convection Algorithm {Simple-Detailed-CeilingDiffuser-TrombeWall},Zone Outside Convection Algorithm {Simple-Detailed-Tarp-MoWitt-DOE-2-BLAST}, Floor Area {m2},Exterior Gross Wall Area {m2},Exterior Net Wall Area {m2},Exterior Window Area {m2}, Number of Surfaces, Number of SubSurfaces, Number of Shading SubSurfaces,  Part of Total Building Area
+ Zone Information, ROOM,0.0,0.00,0.00,0.00,0.00,0.00,2.35,1,1,1,-21.00,21.00,-12.00,12.00,0.00,4.70,4.70,4737.60,TARP,DOE-2,1008.00,620.40,620.40,0.00,6,0,0,Yes
+ Zone Information, ATTIC,0.0,0.00,0.00,0.00,-9.41E-013,9.78E-014,9.69,1,1,1,-21.00,21.00,-12.00,12.00,4.70,18.97,9.90,9953.81,TARP,DOE-2,1008.00,1010.75,1010.75,0.00,47,0,0,No
+! <Zone Internal Gains Nominal>,Zone Name, Floor Area {m2},# Occupants,Area per Occupant {m2/person},Occupant per Area {person/m2},Interior Lighting {W/m2},Electric Load {W/m2},Gas Load {W/m2},Other Load {W/m2},Hot Water Eq {W/m2},Steam Equipment {W/m2},Sum Loads per Area {W/m2},Outdoor Controlled Baseboard Heat
+ Zone Internal Gains Nominal, ROOM,1008.00,0.0,N/A,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,No
+ Zone Internal Gains Nominal, ATTIC,1008.00,0.0,N/A,0.000,0.000,0.000,0.000,0.000,0.000,0.000,0.000,No
+! <RoomAir Model>, Zone Name, Mixing/Mundt/UCSDDV/UCSDCV/UCSDUFI/UCSDUFE/User Defined
+RoomAir Model,ROOM,Mixing/Well-Stirred
+RoomAir Model,ATTIC,Mixing/Well-Stirred
+! <AirflowNetwork Model:Control>, No Multizone or Distribution/Multizone with Distribution/Multizone without Distribution/Multizone with Distribution only during Fan Operation
+AirflowNetwork Model:Control,NoMultizoneOrDistribution
+! <Zone Volume Capacitance Multiplier>, Sensible Heat Capacity Multiplier, Moisture Capacity Multiplier, Carbon Dioxide Capacity Multiplier, Generic Contaminant Capacity Multiplier
+Zone Volume Capacitance Multiplier,   1.000 ,   1.000,   1.000,   1.000
+! <Zone Surfaces>,Zone Name,# Surfaces, Vertices are shown starting at Upper-Left-Corner => Counter-Clockwise => World Coordinates
+! <Shading Surfaces>,Number of Shading Surfaces,# Surfaces, Vertices are shown starting at Upper-Left-Corner => Counter-Clockwise => World Coordinates
+! <HeatTransfer Surface>,Surface Name,Surface Class,Base Surface,Heat Transfer Algorithm,Construction,Nominal U (w/o film coefs) {W/m2-K},Nominal U (with film coefs) {W/m2-K},Solar Diffusing,Area (Net) {m2},Area (Gross) {m2},Area (Sunlit Calc) {m2},Azimuth {deg},Tilt {deg},~Width {m},~Height {m},Reveal {m},ExtBoundCondition,ExtConvCoeffCalc,IntConvCoeffCalc,SunExposure,WindExposure,ViewFactorToGround,ViewFactorToSky,ViewFactorToGround-IR,ViewFactorToSky-IR,#Sides,Vertex 1 X {m},Vertex 1 Y {m},Vertex 1 Z {m},Vertex 2 X {m},Vertex 2 Y {m},Vertex 2 Z {m},Vertex 3 X {m},Vertex 3 Y {m},Vertex 3 Z {m},Vertex 4 X {m},Vertex 4 Z {m},Vertex 4 Z {m},{etc}
+! <Shading Surface>,Surface Name,Surface Class,Base Surface,Heat Transfer Algorithm,Transmittance Schedule,Min Schedule Value,Max Schedule Value,Solar Diffusing,Area (Net) {m2},Area (Gross) {m2},Area (Sunlit Calc) {m2},Azimuth {deg},Tilt {deg},~Width {m},~Height {m},Reveal {m},ExtBoundCondition,ExtConvCoeffCalc,IntConvCoeffCalc,SunExposure,WindExposure,ViewFactorToGround,ViewFactorToSky,ViewFactorToGround-IR,ViewFactorToSky-IR,#Sides,Vertex 1 X {m},Vertex 1 Y {m},Vertex 1 Z {m},Vertex 2 X {m},Vertex 2 Y {m},Vertex 2 Z {m},Vertex 3 X {m},Vertex 3 Y {m},Vertex 3 Z {m},Vertex 4 X {m},Vertex 4 Z {m},Vertex 4 Z {m},{etc}
+! <Frame/Divider Surface>,Surface Name,Surface Class,Base Surface,Heat Transfer Algorithm,Construction,Nominal U (w/o film coefs) {W/m2-K},Nominal U (with film coefs) {W/m2-K},Solar Diffusing,Area (Net) {m2},Area (Gross) {m2},Area (Sunlit Calc) {m2},Azimuth {deg},Tilt {deg},~Width {m},~Height {m},Reveal {m}
+Shading Surfaces,Number of Shading Surfaces,12
+Shading Surface,EAVE_1,Detached Shading:Building,,None,,0.0,0.0, ,87.35,87.35,87.35,3.65,26.06,19.18,4.45,,,,,,,,,,,4,0.00,12.00,10.83,0.00,16.00,8.88,-19.17,16.19,9.38,-19.17,12.00,11.43
+Shading Surface,EAVE_4,Detached Shading:Building,,None,,0.0,0.0, ,21.13,21.13,21.13,22.79,27.90,1.87,7.12,,,,,,,,,,,4,-25.93,16.93,10.41,-21.00,12.00,11.80,-19.17,12.00,11.43,-19.17,16.19,9.38
+Shading Surface,EAVE_10,Detached Shading:Building,,None,,0.0,0.0, ,87.35,87.35,87.35,356.35,26.06,19.18,4.66,,,,,,,,,,,4,19.17,12.00,11.43,19.17,16.19,9.38,0.00,16.00,8.88,0.00,12.00,10.83
+Shading Surface,EAVE_13,Detached Shading:Building,,None,,0.0,0.0, ,21.13,21.13,21.13,337.21,27.90,6.88,7.12,,,,,,,,,,,4,21.00,12.00,11.80,25.93,16.93,10.41,19.17,16.19,9.38,19.17,12.00,11.43
+Shading Surface,EAVE_17,Detached Shading:Building,,None,,0.0,0.0, ,67.37,67.37,67.37,259.23,19.58,16.98,7.12,,,,,,,,,,,4,-21.00,12.00,11.80,-25.93,16.93,10.41,-25.00,0.00,9.61,-21.00,0.00,11.00
+Shading Surface,EAVE_20,Detached Shading:Building,,None,,0.0,0.0, ,67.37,67.37,67.37,100.77,19.58,7.12,16.98,,,,,,,,,,,4,25.00,0.00,9.61,25.93,16.93,10.41,21.00,12.00,11.80,21.00,0.00,11.00
+Shading Surface,EAVE_23,Detached Shading:Building,,None,,0.0,0.0, ,87.35,87.35,87.35,176.35,26.06,19.18,4.66,,,,,,,,,,,4,-19.17,-12.00,11.43,-19.17,-16.19,9.38,0.00,-16.00,8.88,0.00,-12.00,10.83
+Shading Surface,EAVE_26,Detached Shading:Building,,None,,0.0,0.0, ,21.13,21.13,21.13,157.21,27.90,6.88,7.12,,,,,,,,,,,4,-21.00,-12.00,11.80,-25.93,-16.93,10.41,-19.17,-16.19,9.38,-19.17,-12.00,11.43
+Shading Surface,EAVE_30,Detached Shading:Building,,None,,0.0,0.0, ,87.35,87.35,87.35,183.65,26.06,19.18,4.66,,,,,,,,,,,4,19.17,-16.19,9.38,19.17,-12.00,11.43,0.00,-12.00,10.83,0.00,-16.00,8.88
+Shading Surface,EAVE_33,Detached Shading:Building,,None,,0.0,0.0, ,21.13,21.13,21.13,202.79,27.90,1.87,7.12,,,,,,,,,,,4,25.93,-16.93,10.41,21.00,-12.00,11.80,19.17,-12.00,11.43,19.17,-16.19,9.38
+Shading Surface,EAVE_39,Detached Shading:Building,,None,,0.0,0.0, ,67.37,67.37,67.37,280.77,19.58,16.98,4.24,,,,,,,,,,,4,-21.00,0.00,11.00,-25.00,0.00,9.61,-25.93,-16.93,10.41,-21.00,-12.00,11.80
+Shading Surface,EAVE_42,Detached Shading:Building,,None,,0.0,0.0, ,67.37,67.37,67.37,79.23,19.58,12.03,4.24,,,,,,,,,,,4,25.00,0.00,9.61,21.00,0.00,11.00,21.00,-12.00,11.80,25.93,-16.93,10.41
+Zone Surfaces,ROOM,6
+HeatTransfer Surface,WALL_00073,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,197.40,197.40,197.40,180.00,90.00,4.70,42.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-21.00,-12.00,0.00,21.00,-12.00,0.00,21.00,-12.00,4.70,-21.00,-12.00,4.70
+HeatTransfer Surface,WALL_00075,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,112.80,112.80,112.80,90.00,90.00,4.70,24.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,21.00,-12.00,0.00,21.00,12.00,0.00,21.00,12.00,4.70,21.00,-12.00,4.70
+HeatTransfer Surface,WALL_00077,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,197.40,197.40,197.40,0.00,90.00,4.70,42.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,21.00,12.00,0.00,-21.00,12.00,0.00,-21.00,12.00,4.70,21.00,12.00,4.70
+HeatTransfer Surface,WALL_00079,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,112.80,112.80,112.80,270.00,90.00,4.70,24.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-21.00,12.00,0.00,-21.00,-12.00,0.00,-21.00,-12.00,4.70,-21.00,12.00,4.70
+HeatTransfer Surface,FLOOR_00105,Floor,,CTF - ConductionTransferFunction,FLOOR_CONSTRUCTION,0.359,0.330,,1008.00,1008.00,1008.00,270.00,180.00,24.00,42.00,0.00,Ground,N/A-Ground,ASHRAETARP,NoSun,NoWind,1.00,0.00,1.00,0.00,4,-21.00,12.00,0.00,21.00,12.00,0.00,21.00,-12.00,0.00,-21.00,-12.00,0.00
+HeatTransfer Surface,CEILING_00106,Roof,,CTF - ConductionTransferFunction,CEILING_CONSTRUCTION,0.359,0.336,,1008.00,1008.00,1008.00,90.00,0.00,24.00,42.00,0.00,ATTICFLOOR_00107,Other/Same Surface Int Conv,ASHRAETARP,NoSun,NoWind,0.00,1.00,0.00,1.00,4,-21.00,-12.00,4.70,21.00,-12.00,4.70,21.00,12.00,4.70,-21.00,12.00,4.70
+Zone Surfaces,ATTIC,47
+HeatTransfer Surface,GABLE_00065,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,72.79,72.79,72.79,270.00,90.00,10.19,12.06,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-19.17,0.00,18.97,-19.17,10.17,12.49,-19.17,0.00,11.81,-19.17,-10.17,12.49
+HeatTransfer Surface,GABLE_00069,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,72.79,72.79,72.79,90.00,90.00,12.06,12.06,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,19.17,10.17,12.49,19.17,0.00,18.97,19.17,-10.17,12.49,19.17,0.00,11.81
+HeatTransfer Surface,WALL_00074,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,171.22,171.22,171.22,180.00,90.00,4.08,42.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-21.00,-12.00,4.70,21.00,-12.00,4.70,21.00,-12.00,8.78,-21.00,-12.00,8.78
+HeatTransfer Surface,WALL_00076,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,97.84,97.84,97.84,90.00,90.00,4.08,24.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,21.00,-12.00,4.70,21.00,12.00,4.70,21.00,12.00,8.78,21.00,-12.00,8.78
+HeatTransfer Surface,WALL_00078,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,171.22,171.22,171.22,0.00,90.00,4.08,42.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,21.00,12.00,4.70,-21.00,12.00,4.70,-21.00,12.00,8.78,21.00,12.00,8.78
+HeatTransfer Surface,WALL_00080,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,97.84,97.84,97.84,270.00,90.00,4.08,24.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-21.00,12.00,4.70,-21.00,-12.00,4.70,-21.00,-12.00,8.78,-21.00,12.00,8.78
+HeatTransfer Surface,INFILL_00081,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,45.06,45.06,45.06,0.00,90.00,2.65,19.17,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,0.00,12.00,8.78,-19.17,12.00,8.78,-19.17,12.00,11.43,0.00,12.00,10.83
+HeatTransfer Surface,INFILL_00083,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,5.19,5.19,5.19,0.00,90.00,1.87,3.02,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-21.00,12.00,8.78,-21.00,12.00,11.80,-19.17,12.00,11.43,-19.17,12.00,8.78
+HeatTransfer Surface,INFILL_00085,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,45.06,45.06,45.06,0.00,90.00,2.05,19.17,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,19.17,12.00,8.78,0.00,12.00,8.78,0.00,12.00,10.83,19.17,12.00,11.43
+HeatTransfer Surface,INFILL_00087,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,5.19,5.19,5.19,0.00,90.00,2.65,1.83,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,21.00,12.00,8.78,19.17,12.00,8.78,19.17,12.00,11.43,21.00,12.00,11.80
+HeatTransfer Surface,INFILL_00089,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,31.51,31.51,31.51,270.00,90.00,2.23,12.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-21.00,12.00,8.78,-21.00,0.00,8.78,-21.00,0.00,11.00,-21.00,12.00,11.80
+HeatTransfer Surface,INFILL_00101,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,31.51,31.51,31.51,270.00,90.00,3.02,12.00,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-21.00,0.00,8.78,-21.00,-12.00,8.78,-21.00,-12.00,11.80,-21.00,0.00,11.00
+HeatTransfer Surface,INFILL_00091,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,31.51,31.51,31.51,90.00,90.00,12.03,3.02,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,21.00,12.00,8.78,21.00,12.00,11.80,21.00,0.00,11.00,21.00,0.00,8.78
+HeatTransfer Surface,INFILL_00103,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,31.51,31.51,31.51,90.00,90.00,12.03,2.23,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,21.00,0.00,8.78,21.00,0.00,11.00,21.00,-12.00,11.80,21.00,-12.00,8.78
+HeatTransfer Surface,INFILL_00093,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,45.06,45.06,45.06,180.00,90.00,2.05,19.17,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-19.17,-12.00,8.78,0.00,-12.00,8.78,0.00,-12.00,10.83,-19.17,-12.00,11.43
+HeatTransfer Surface,INFILL_00095,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,5.19,5.19,5.19,180.00,90.00,2.65,1.83,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,-21.00,-12.00,8.78,-19.17,-12.00,8.78,-19.17,-12.00,11.43,-21.00,-12.00,11.80
+HeatTransfer Surface,INFILL_00097,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,45.06,45.06,45.06,180.00,90.00,19.18,2.65,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,19.17,-12.00,8.78,19.17,-12.00,11.43,0.00,-12.00,10.83,0.00,-12.00,8.78
+HeatTransfer Surface,INFILL_00099,Wall,,CTF - ConductionTransferFunction,WALL_CONSTRUCTION,0.359,0.341,,5.19,5.19,5.19,180.00,90.00,1.87,3.02,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,0.50,0.50,0.50,0.50,4,21.00,-12.00,8.78,21.00,-12.00,11.80,19.17,-12.00,11.43,19.17,-12.00,8.78
+HeatTransfer Surface,ATTICFLOOR_00107,Floor,,CTF - ConductionTransferFunction,CEILING_CONSTRUCTION,0.359,0.330,,1008.00,1008.00,1008.00,270.00,180.00,24.00,42.00,0.00,CEILING_00106,Other/Same Surface Int Conv,ASHRAETARP,NoSun,NoWind,1.00,0.00,1.00,0.00,4,-21.00,12.00,4.70,21.00,12.00,4.70,21.00,-12.00,4.70,-21.00,-12.00,4.70
+HeatTransfer Surface,ROOF_00001,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,21.34,21.34,21.34,3.65,26.06,19.18,1.11,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,5.08E-002,0.95,5.40E-002,0.95,4,0.00,11.00,11.32,0.00,12.00,10.83,-19.17,12.00,11.43,-19.17,11.00,11.91
+HeatTransfer Surface,ROOF_00004,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,1.50,1.50,1.50,22.79,27.90,0.85,1.44,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,5.81E-002,0.94,6.74E-002,0.93,4,-21.00,12.00,11.80,-20.00,11.00,12.08,-19.17,11.00,11.91,-19.17,12.00,11.43
+HeatTransfer Surface,ROOF_00007,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,19.33,19.33,19.33,2.59,34.62,19.18,1.01,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,8.86E-002,0.91,8.86E-002,0.91,4,0.00,10.17,11.89,0.00,11.00,11.32,-19.17,11.00,11.91,-19.17,10.17,12.49
+HeatTransfer Surface,ROOF_00009,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,21.34,21.34,21.34,356.35,26.06,19.18,1.11,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,5.08E-002,0.95,5.32E-002,0.95,4,19.17,11.00,11.91,19.17,12.00,11.43,0.00,12.00,10.83,0.00,11.00,11.32
+HeatTransfer Surface,ROOF_00012,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,19.33,19.33,19.33,357.41,34.62,19.18,1.01,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,8.86E-002,0.91,8.86E-002,0.91,4,19.17,10.17,12.49,19.17,11.00,11.91,0.00,11.00,11.32,0.00,10.17,11.89
+HeatTransfer Surface,ROOF_00014,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,1.50,1.50,1.50,337.21,27.90,1.87,1.44,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,5.81E-002,0.94,6.72E-002,0.93,4,20.00,11.00,12.08,21.00,12.00,11.80,19.17,12.00,11.43,19.17,11.00,11.91
+HeatTransfer Surface,ROOF_00017,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,0.42,0.42,0.42,16.56,35.74,1.24,0.85,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,9.42E-002,0.91,9.78E-002,0.90,3,-19.17,11.00,11.91,-20.00,11.00,12.08,-19.17,10.17,12.49
+HeatTransfer Surface,ROOF_00018,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,231.26,231.26,231.26,2.80,32.54,19.18,12.06,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,7.85E-002,0.92,7.85E-002,0.92,4,0.00,0.00,18.37,0.00,10.17,11.89,-19.17,10.17,12.49,-19.17,0.00,18.97
+HeatTransfer Surface,ROOF_00020,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,231.26,231.26,231.26,357.20,32.54,19.18,12.06,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,7.85E-002,0.92,7.85E-002,0.92,4,19.17,0.00,18.97,19.17,10.17,12.49,0.00,10.17,11.89,0.00,0.00,18.37
+HeatTransfer Surface,ROOF_00022,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,0.42,0.42,0.42,343.44,35.74,0.85,1.24,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,9.42E-002,0.91,9.78E-002,0.90,3,19.17,10.17,12.49,20.00,11.00,12.08,19.17,11.00,11.91
+HeatTransfer Surface,ROOF_00023,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,231.26,231.26,231.26,177.20,32.54,19.18,12.06,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,7.85E-002,0.92,7.85E-002,0.92,4,0.00,-10.17,11.89,0.00,0.00,18.37,-19.17,0.00,18.97,-19.17,-10.17,12.49
+HeatTransfer Surface,ROOF_00025,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,231.26,231.26,231.26,182.80,32.54,19.18,12.06,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,7.85E-002,0.92,7.85E-002,0.92,4,19.17,-10.17,12.49,19.17,0.00,18.97,0.00,0.00,18.37,0.00,-10.17,11.89
+HeatTransfer Surface,ROOF_00027,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,12.21,12.21,12.21,259.23,19.58,1.44,11.02,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,2.89E-002,0.97,0.19,0.81,4,-20.00,0.00,11.35,-20.00,11.00,12.08,-21.00,12.00,11.80,-21.00,0.00,11.00
+HeatTransfer Surface,ROOF_00030,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,10.05,10.05,10.05,263.12,29.04,1.24,10.19,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,6.28E-002,0.94,0.24,0.76,4,-19.17,0.00,11.81,-19.17,10.17,12.49,-20.00,11.00,12.08,-20.00,0.00,11.35
+HeatTransfer Surface,ROOF_00032,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,12.21,12.21,12.21,100.77,19.58,11.02,1.44,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,2.89E-002,0.97,0.19,0.81,4,21.00,12.00,11.80,20.00,11.00,12.08,20.00,0.00,11.35,21.00,0.00,11.00
+HeatTransfer Surface,ROOF_00035,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,10.05,10.05,10.05,96.88,29.04,1.24,11.02,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,6.28E-002,0.94,0.24,0.76,4,20.00,0.00,11.35,20.00,11.00,12.08,19.17,10.17,12.49,19.17,0.00,11.81
+HeatTransfer Surface,ROOF_00037,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,21.34,21.34,21.34,176.35,26.06,1.11,19.18,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,5.08E-002,0.95,5.40E-002,0.95,4,0.00,-11.00,11.32,-19.17,-11.00,11.91,-19.17,-12.00,11.43,0.00,-12.00,10.83
+HeatTransfer Surface,ROOF_00040,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,1.50,1.50,1.50,157.21,27.90,1.87,1.44,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,5.81E-002,0.94,6.72E-002,0.93,4,-20.00,-11.00,12.08,-21.00,-12.00,11.80,-19.17,-12.00,11.43,-19.17,-11.00,11.91
+HeatTransfer Surface,ROOF_00043,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,19.33,19.33,19.33,177.41,34.62,1.01,19.18,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,8.86E-002,0.91,8.86E-002,0.91,4,0.00,-10.17,11.89,-19.17,-10.17,12.49,-19.17,-11.00,11.91,0.00,-11.00,11.32
+HeatTransfer Surface,ROOF_00045,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,21.34,21.34,21.34,183.65,26.06,19.18,1.11,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,5.08E-002,0.95,5.37E-002,0.95,4,19.17,-12.00,11.43,19.17,-11.00,11.91,0.00,-11.00,11.32,0.00,-12.00,10.83
+HeatTransfer Surface,ROOF_00048,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,19.33,19.33,19.33,182.59,34.62,1.01,19.18,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,8.86E-002,0.91,8.86E-002,0.91,4,19.17,-10.17,12.49,0.00,-10.17,11.89,0.00,-11.00,11.32,19.17,-11.00,11.91
+HeatTransfer Surface,ROOF_00050,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,1.50,1.50,1.50,202.79,27.90,0.85,1.44,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,5.81E-002,0.94,6.74E-002,0.93,4,21.00,-12.00,11.80,20.00,-11.00,12.08,19.17,-11.00,11.91,19.17,-12.00,11.43
+HeatTransfer Surface,ROOF_00053,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,0.42,0.42,0.42,163.44,35.74,0.85,1.24,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,9.42E-002,0.91,9.78E-002,0.90,3,-19.17,-10.17,12.49,-20.00,-11.00,12.08,-19.17,-11.00,11.91
+HeatTransfer Surface,ROOF_00054,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,0.42,0.42,0.42,196.56,35.74,1.24,0.85,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,9.42E-002,0.91,9.78E-002,0.90,3,19.17,-11.00,11.91,20.00,-11.00,12.08,19.17,-10.17,12.49
+HeatTransfer Surface,ROOF_00055,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,12.21,12.21,12.21,280.77,19.58,12.03,1.06,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,2.89E-002,0.97,0.19,0.81,4,-20.00,0.00,11.35,-21.00,0.00,11.00,-21.00,-12.00,11.80,-20.00,-11.00,12.08
+HeatTransfer Surface,ROOF_00058,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,10.05,10.05,10.05,276.88,29.04,11.02,0.95,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,6.28E-002,0.94,0.24,0.76,4,-19.17,0.00,11.81,-20.00,0.00,11.35,-20.00,-11.00,12.08,-19.17,-10.17,12.49
+HeatTransfer Surface,ROOF_00060,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,12.21,12.21,12.21,79.23,19.58,11.02,1.06,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,2.89E-002,0.97,0.19,0.81,4,21.00,0.00,11.00,20.00,0.00,11.35,20.00,-11.00,12.08,21.00,-12.00,11.80
+HeatTransfer Surface,ROOF_00063,Roof,,CTF - ConductionTransferFunction,ROOF_CONSTRUCTION,0.359,0.336,,10.05,10.05,10.05,83.12,29.04,10.19,0.95,0.00,ExternalEnvironment,DOE-2,ASHRAETARP,SunExposed,WindExposed,6.28E-002,0.94,0.24,0.76,4,20.00,0.00,11.35,19.17,0.00,11.81,19.17,-10.17,12.49,20.00,-11.00,12.08
+! <Environment>,Environment Name,Environment Type, Start Date, End Date, Start DayOfWeek, Duration {#days}, Source:Start DayOfWeek,  Use Daylight Saving, Use Holidays, Apply Weekend Holiday Rule,  Use Rain Values, Use Snow Values, Sky Temperature Model
+! <Environment:Special Days>, Special Day Name, Special Day Type, Source, Start Date, Duration {#days}
+! <Environment:Daylight Saving>, Daylight Saving Indicator, Source, Start Date, End Date
+! <Environment:WarmupDays>, NumberofWarmupDays
+Environment,GEOMETRY_CHECK_DAY,SizingPeriod:DesignDay,01/21,01/21,WinterDesignDay,1,N/A,N/A,N/A,N/A,N/A,N/A,Clark and Allen
+Environment:Daylight Saving,No,SizingPeriod:DesignDay
+! <Environment:Design Day Data>, Max Dry-Bulb Temp {C}, Temp Range {dC}, Temp Range Ind Type, Hum Ind Type, Hum Ind Value at Max Temp, Hum Ind Units, Pressure {Pa}, Wind Direction {deg CW from N}, Wind Speed {m/s}, Clearness, Rain, Snow
+! <Environment:Design Day Misc>,DayOfYear,ASHRAE A Coeff,ASHRAE B Coeff,ASHRAE C Coeff,Solar Constant-Annual Variation,Eq of Time {minutes}, Solar Declination Angle {deg}, Solar Model
+Environment:Design Day Data,5.00,5.00,DefaultMultipliers,Wetbulb,2.00,{C},101325,0,3.0,0.00,No,No
+Environment:Design Day Misc, 21,1229.0,0.1415,5.7310E-002,1.0,-11.15,-20.1,ASHRAEClearSky
+Environment:WarmupDays, 20
+! <Warmup Convergence Information>,Zone Name,Environment Type/Name,Average Warmup Temperature Difference {deltaC},Std Dev Warmup Temperature Difference {deltaC},Max Temperature Pass/Fail Convergence,Min Temperature Pass/Fail Convergence,Average Warmup Load Difference {W},Std Dev Warmup Load Difference {W},Heating Load Pass/Fail Convergence,Cooling Load Pass/Fail Convergence
+ Warmup Convergence Information,ROOM,SizingPeriod: GEOMETRY_CHECK_DAY,3.0376065411E-003,1.4653048909E-004,Pass,Pass,0.0000000000,0.0000000000,Pass,Pass
+ Warmup Convergence Information,ATTIC,SizingPeriod: GEOMETRY_CHECK_DAY,3.4148059431E-003,3.6022470086E-004,Pass,Pass,0.0000000000,0.0000000000,Pass,Pass
+! <Program Control Information:Threads/Parallel Sims>, Threading Supported,Maximum Number of Threads, Env Set Threads (OMP_NUM_THREADS), EP Env Set Threads (EP_OMP_NUM_THREADS), IDF Set Threads, Number of Threads Used (Interior Radiant Exchange), Number Nominal Surfaces, Number Parallel Sims
+Program Control:Threads/Parallel Sims, No,1, N/A, N/A, N/A, N/A, N/A, N/A
+End of Data

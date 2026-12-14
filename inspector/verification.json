@@ -1,0 +1,144 @@
+{
+  "runs": [
+    {
+      "id": "export-default",
+      "label": "생성기 기본값 · 실내와 Attic 설비 없음",
+      "hours": 24,
+      "sqlIntegrity": "ok",
+      "hashes": "native files and ZIP match",
+      "severe": 0,
+      "passed": 8,
+      "notApplicable": 1
+    },
+    {
+      "id": "baseline",
+      "label": "검증용 · 실내 냉난방 / Attic 비공조",
+      "hours": 8760,
+      "sqlIntegrity": "ok",
+      "hashes": "native files and ZIP match",
+      "severe": 0,
+      "passed": 9,
+      "notApplicable": 0
+    },
+    {
+      "id": "both",
+      "label": "분리 운전 · 실내 20°C / Attic 15°C",
+      "hours": 24,
+      "sqlIntegrity": "ok",
+      "hashes": "native files and ZIP match",
+      "severe": 0,
+      "passed": 9,
+      "notApplicable": 0
+    },
+    {
+      "id": "cooling",
+      "label": "냉방 확인 · 실내 18/20°C",
+      "hours": 8760,
+      "sqlIntegrity": "ok",
+      "hashes": "native files and ZIP match",
+      "severe": 0,
+      "passed": 9,
+      "notApplicable": 0
+    },
+    {
+      "id": "roof-r",
+      "label": "재료 반응 · 지붕 단열 R=0.5",
+      "hours": 8760,
+      "sqlIntegrity": "ok",
+      "hashes": "native files and ZIP match",
+      "severe": 0,
+      "passed": 9,
+      "notApplicable": 0
+    },
+    {
+      "id": "wwr-20",
+      "label": "WWR 20% · 실내 외벽 중앙점 축소",
+      "hours": 8760,
+      "sqlIntegrity": "ok",
+      "hashes": "native files and ZIP match",
+      "severe": 0,
+      "passed": 9,
+      "notApplicable": 0
+    },
+    {
+      "id": "wwr-40",
+      "label": "WWR 40% · 실내 외벽 중앙점 축소",
+      "hours": 8760,
+      "sqlIntegrity": "ok",
+      "hashes": "native files and ZIP match",
+      "severe": 0,
+      "passed": 9,
+      "notApplicable": 0
+    },
+    {
+      "id": "wwr-60",
+      "label": "WWR 60% · 실내 외벽 중앙점 축소",
+      "hours": 8760,
+      "sqlIntegrity": "ok",
+      "hashes": "native files and ZIP match",
+      "severe": 0,
+      "passed": 9,
+      "notApplicable": 0
+    }
+  ],
+  "browserQA": [
+    "8 case selections",
+    "4 actual WWR40 window rows",
+    "window selection to 3D + SQL detail",
+    "selected Construction link",
+    "actual summer-hour surface temperature changes",
+    "8760-row CSV downloaded and checked"
+  ],
+  "existingGenerator": "unchanged",
+  "multiOccupiedFloors": "not verified",
+  "zoneVolumeAudit": {
+    "inputSha256": "800090854dde699fe2a1cf172aade66b3f5a007d882c2742071ca9c15686bb8f",
+    "exitCode": 0,
+    "source": "data/zone-envelope.json",
+    "originalEightCasesUnchanged": true,
+    "zones": [
+      {
+        "name": "ROOM",
+        "automaticVolume": 4737.6,
+        "inputIntegratedVolume": 4737.6,
+        "boundingBoxVolume": 4737.6,
+        "fractionOfBox": 1.0,
+        "closure": {
+          "faces": 6,
+          "uniqueVertices": 8,
+          "splitEdges": 12,
+          "unmatchedEdges": 0,
+          "examples": []
+        }
+      },
+      {
+        "name": "ATTIC",
+        "automaticVolume": 9953.805205006487,
+        "inputIntegratedVolume": 9953.805204996484,
+        "boundingBoxVolume": 14381.38495584,
+        "fractionOfBox": 0.6921311984604405,
+        "closure": {
+          "faces": 47,
+          "uniqueVertices": 51,
+          "splitEdges": 96,
+          "unmatchedEdges": 0,
+          "examples": []
+        }
+      }
+    ],
+    "sectionTests": {
+      "horizontalSectionsPerZone": 199,
+      "verticalSectionsPerZone": 2,
+      "result": "closed; integrated slice areas match DXF shell volume"
+    },
+    "browserQA": [
+      "Room/Attic switch",
+      "bottom/top height controls",
+      "actual sloping DXF sections",
+      "box overlay",
+      "native SQL face selection",
+      "existing geometry tab regression"
+    ],
+    "evidenceHashes": "all native files match ZIP"
+  }
+}
